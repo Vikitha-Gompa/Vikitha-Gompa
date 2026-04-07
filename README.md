@@ -23,35 +23,17 @@
 
 ## 🚀 Featured Projects  
 
-### ☁️ AWS Serverless File Handler  
-🔗 https://github.com/Vikitha-Gompa/cloud-aws-serverless-file-handler  
-- Event-driven file processing using AWS Lambda & S3  
-- Infrastructure as Code with AWS CDK (Java)  
-- Scalable and cost-efficient serverless architecture  
+- ☁️ **AWS Serverless File Handler**  
+  🔗 https://github.com/Vikitha-Gompa/cloud-aws-serverless-file-handler  
 
----
+- 🤖 **AI Agents & Chatbots**  
+  🔗 https://github.com/Vikitha-Gompa/AI-agents-Chat-Bots-Building  
 
-### 🤖 AI Agents & Chatbots  
-🔗 https://github.com/Vikitha-Gompa/AI-agents-Chat-Bots-Building  
-- Built using LangChain & LangGraph  
-- Multi-step reasoning and agent-based workflows  
-- Context-aware conversational AI system  
+- 💻 **CodeCollab Platform**  
+  🔗 https://github.com/Vikitha-Gompa/codecollab  
 
----
-
-### 💻 CodeCollab Platform  
-🔗 https://github.com/Vikitha-Gompa/codecollab  
-- Backend system for collaborative coding workflows  
-- Modular API design and scalable architecture  
-- Designed for real-time system extensions  
-
----
-
-### 📊 Smart Attendance System  
-🔗 https://github.com/Vikitha-Gompa/smart-attendance-system  
-- Web-based attendance tracking system  
-- Interactive UI with real-time updates  
-- Scalable frontend architecture  
+- 📊 **Smart Attendance System**  
+  🔗 https://github.com/Vikitha-Gompa/smart-attendance-system  
 
 ---
 
